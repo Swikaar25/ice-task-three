@@ -65,4 +65,4 @@ The website is made up of **four main pages**. You can navigate between them usi
 
 ## 👨‍💻 Author
 
-Designed and developed by **[Your Name]** (2025).  
+Designed and developed by SWIKAAR SAMLALL (2025).  
